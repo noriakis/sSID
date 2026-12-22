@@ -1,0 +1,11 @@
+*~undo-tree~
+*~
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# macOS
+.DS_Store

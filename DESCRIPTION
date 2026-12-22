@@ -1,0 +1,25 @@
+Package: sSID
+Type: Package
+Title: Sign-augmented Structural Intervention Distance
+Version: 0.99.0
+Date: 2025-10-30
+Authors@R: c(
+    person("Noriaki", "Sato",
+           email = "noriakis@ims.u-tokyo.ac.jp",
+           role = c("aut", "cre")),
+    person("Jonas", "Peters",
+           role = c("ctb", "cph"),
+           comment = "Original SID implementation"),
+    person("Fred", "Gruber",
+           role = "ctb",
+           comment = "Maintenance of the original SID package")
+    )
+Encoding: UTF-8
+Imports: pcalg, igraph, RBGL, Matrix, methods
+Description: Computes the sign-augmented Structural Intervention
+    Distance (sSID) and its weighted variant (wsSID) for evaluating
+    signed directed acyclic graphs. This package extends the
+    original implementation of Structural Intervention Distance
+    (SID) by Jonas Peters, distributed under the FreeBSD license.
+URL: https://github.com/noriakis/sSID
+License: FreeBSD
